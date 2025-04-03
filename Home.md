@@ -14,7 +14,6 @@ Welcome to the ObjectPoolManager wiki!
 ![企业微信截图_20250403211605](https://github.com/user-attachments/assets/7b6bdcf0-1dbe-4365-82db-98e10279a24f)
 
  1. Object Pool Function : 
-
         * GetObjectFromPool : Spawn Actor correspond Pool Function Name 
         * RecycleObjectToPool : Destroy Actor correspond Pool Function Name
 
